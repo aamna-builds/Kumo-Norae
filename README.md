@@ -15,6 +15,18 @@ No Wi-Fi. No Bluetooth. No app. Just your songs on a microSD card and a pair of 
 - **Pocket mode:** tuck it into its cloud pouch and keep listening
 - **Charms:** a loop for hanging charms and decorating it your way
 
+## Early concept sketches
+
+Made on Canva. These are early concept sketches and may change depending on how viable the project turns out to be and whether it's possible to build it exactly like this.
+
+**The player:** out and playing, tucked into its cloud pouch, side view, and what goes inside
+
+![Concept sketches](design/concept-sketches.png)
+
+**Kumo's screens:** sleeping, playing, volume, skip, Side B and low battery
+
+![Kumo face screens](design/kumo-face-screens.png)
+
 ## Status
 
 🛠️ Early stage. Designs and sketches are in progress.
